@@ -1,0 +1,20 @@
+{
+    "panel_config_path": {
+        "description": "QQ「贴表情」面板配置文件路径",
+        "hint": "用于把中文名（如 赞、问号）解析成 ID。默认指向本机 QQ 客户端资源；换机器或换 QQ 版本时改这里。",
+        "type": "string",
+        "default": "/opt/QQ/resources/app/resource/default-emojis/default_config.json"
+    },
+    "face_config_path": {
+        "description": "QQ 运行时表情表路径",
+        "hint": "作为面板表的补充，能多覆盖一些条目。默认指向 NapCat 所用 QQ 用户目录下的 face_config.json。",
+        "type": "string",
+        "default": "/root/.config/QQ/nt_qq/global/nt_data/Emoji/emoji-resource/face_config.json"
+    },
+    "default_action": {
+        "description": "默认动作",
+        "hint": "填 add 表示贴表情，填 remove 表示取消。只有调用方没有显式指定动作时才生效。",
+        "type": "string",
+        "default": "add"
+    }
+}

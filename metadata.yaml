@@ -1,0 +1,8 @@
+name: astrbot_plugin_emoji_reaction
+display_name: 指定表情回应
+desc: 按用户点名的表情去贴表情回应，支持表情字符 / 中文名 / 数字 ID 三种写法
+version: v0.1.0
+author: Potccv
+repo: https://github.com/Potccv/astrbot_plugin_emoji_reaction
+support_platforms:
+  - aiocqhttp
